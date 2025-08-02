@@ -1,0 +1,418 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff0f5;
+  color: #333;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.logo span {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1c3c73; 
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 80px 0 80px;
+  background: #fcdde5;
+  gap: 40px;
+  flex-wrap: nowrap; /* ini bikin nggak pindah ke bawah */
+  min-height: 80vh;
+  box-sizing: border-box;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 50%;
+}
+
+.hero-img {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+
+.hero-text h1 {
+  font-size: 90px;
+  font-weight: 800;
+  margin: 0;
+  color: #333;
+  line-height: 1.1;
+}
+
+.hero-text h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.hero-text h4 {
+  background-color: #ff6f91;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-size: 18px;
+  display: inline-block;
+  margin-top: 24px;
+}
+
+.about {
+  background: #fff;
+  padding: 60px 80px;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 120px;
+}
+
+.about-img {
+  flex: 1;
+  min-width: 250px;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-img img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 280px;
+  max-width: 600px;
+  text-align: left;
+}
+
+.about-text h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #ff6f91;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+}
+
+.pilihan-card {
+  background: #f7e5e5;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 300px;
+  height: 400px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 40px;
+
+  
+}
+
+.pilihan-header {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 50px;
+
+}
+
+.pilihan-header .subtitle {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+  color: #888;
+}
+
+.pilihan-header h2 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.pilihan-header .description {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.pilihan-content {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.pilihan-list {
+  display: flex;
+  gap: 30px;
+  flex: 2;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pilihan-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.pilihan-card img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+
+.pilihan-card h4 {
+  margin: 10px 0 5px;
+  font-size: 30px;
+}
+
+.pilihan-card p {
+  font-size: 18px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.pilihan-card strong {
+  color: #1c3c73;
+  font-size: 16px;
+}
+
+
+.contact {
+  padding: 60px 80px;
+  background: #fff;
+  color: #333;
+}
+
+.contact h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #ff6f91;
+}
+
+.contact-form-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.contact-card {
+  background: #ffe5ec;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 50px;
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+.contact-card form label,
+.contact-card p {
+  font-size: 14px;
+}
+
+.contact-card input[type="text"],
+.contact-card input[type="date"],
+.contact-card textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+.contact-card input[type="radio"] {
+  margin-right: 5px;
+}
+
+.contact-card button {
+  background-color: #ff6f91;
+  color: white;
+  padding: 10px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-card button:hover {
+  background-color: #e85c7d;
+}
+
+.contact-card p strong {
+  color: #e85c7d;
+}
+
+/* ===================== RESPONSIVE STYLES ===================== */
+
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 30px;
+  }
+
+  .hero-text, .hero-img {
+    max-width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 60px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    gap: 40px;
+    padding: 0 20px;
+  }
+
+  .about-text, .about-img {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .pilihan-content, .pilihan-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .hero-text h1 {
+    font-size: 48px;
+  }
+
+  .contact-form-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pilihan-card {
+    width: 90%;
+    height: auto;
+  }
+
+  .about {
+    padding: 40px 20px;
+  }
+
+  .contact {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .hero-text h3 {
+    font-size: 16px;
+  }
+
+  .hero-text h4 {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  .pilihan-header h2 {
+    font-size: 28px;
+  }
+
+  .contact h1 {
+    font-size: 28px;
+  }
+
+  .navbar {
+    padding: 10px 20px;
+  }
+
+  .logo span {
+    font-size: 18px;
+  }
+
+  .nav-menu {
+    gap: 10px;
+  }
+
+  .nav-menu li a {
+    font-size: 14px;
+  }
+}
+

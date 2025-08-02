@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pesona Manten</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="gambar/sunda.png" alt="Logo" />
+      <span>Pesona Manten</span>
+    </div>
+
+    <nav>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pilihan">Siger Sunda</a></li>
+        <li><a href="#contact">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h3>#MantenSunda.id</h3>
+      <h1>Pesona Manten <br> SUNDA</h1>
+      <h4>“Memadukan unsur keindahan, adat, dan lokalitas.”</h4>
+    </div>
+    <div class="hero-img">
+      <img src="gambar/sunda.png" alt="Pengantin Sunda" />
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="about-content">
+
+      <div class="about-img">
+        <img src="gambar/about.png" alt="Ilustrasi perahu kertas" />
+      </div>
+
+      <div class="about-text">
+        <h1>About</h1>
+        <p>
+          Adat Sunda merupakan warisan budaya yang kaya akan nilai kesopanan, kelembutan, dan rasa hormat kepada sesama.
+          Dalam keseharian, masyarakat Sunda menjunjung tinggi tata krama, gotong royong, serta filosofi hidup “someah
+          hade ka semah” yang berarti ramah dan baik kepada tamu.
+          <br><br>
+          Dari kesenian, pakaian adat, hingga upacara tradisional seperti seren taun atau ngabagea tamu, setiap aspek
+          budaya Sunda mencerminkan keharmonisan dengan alam dan manusia.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pilihan" class="pilihan">
+    <div class="pilihan-header">
+      <p class="subtitle">MantenSunda.id</p>
+      <h2>Pilihan Pesona Adat Sunda</h2>
+      <p class="description">
+        "Ngajaga budaya teh sarua jeung ngajaga jati diri." <br>
+        (Menjaga budaya berarti menjaga jati diri kita.)
+      </p>
+    </div>
+
+    <div class="pilihan-content">
+      <div class="pilihan-list">
+        <div class="pilihan-card">
+          <img src="gambar/adat (1).png" alt="Siger Majalengka">
+          <h4>Siger Majalengka</h4>
+          <p>Anggun, megah, dan penuh makna.</p>
+        </div>
+
+        <div class="pilihan-card">
+          <img src="gambar/adat (2).png" alt="Sunda Putri">
+          <h4>Sunda Putri</h4>
+          <p>Elegan dalam balutan budaya.</p>
+        </div>
+
+        <div class="pilihan-card">
+          <img src="gambar/adat (3).png" alt="Siger Cirebon">
+          <h4>Siger Cirebon</h4>
+          <p>Keindahan tradisi dalam tiap lekuk</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h1>Message Us</h1>
+    <div class="contact-form-container">
+
+      <div class="contact-card">
+        <form id="contactForm">
+          <label>Nama :</label>
+          <input type="text" id="name" placeholder="Nama" required>
+
+          <label>Tanggal Lahir :</label>
+          <input type="date" id="dob" required>
+
+          <label>Jenis Kelamin :</label><br>
+          <input type="radio" id="male" name="gender" value="Laki - Laki" checked>
+          <label for="male">Laki-Laki</label>
+          <input type="radio" id="female" name="gender" value="Perempuan">
+          <label for="female">Perempuan</label><br><br>
+
+          <label>Pesan :</label>
+          <textarea id="message" rows="4" placeholder="Pesan" required></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <div class="contact-card">
+        <p><strong>Current time</strong> : <span id="currentTime"></span></p>
+        <p><strong>Nama</strong> : <span id="outName">-</span></p>
+        <p><strong>Tanggal Lahir</strong> : <span id="outDob">-</span></p>
+        <p><strong>Jenis Kelamin</strong> : <span id="outGender">-</span></p>
+        <p><strong>Pesan</strong> : <span id="outMessage">-</span></p>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
